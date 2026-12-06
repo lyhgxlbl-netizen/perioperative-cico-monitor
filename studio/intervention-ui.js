@@ -1,4 +1,4 @@
-/* Local learner action panel; student requests never mark observed actions or alter vitals. */
+/* Record learner actions and show the outcome of configured teaching transitions. */
 (function(){'use strict';
 const I=window.InterventionModel,$=id=>document.getElementById(id),node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
 let selected=null,group='drugs';
