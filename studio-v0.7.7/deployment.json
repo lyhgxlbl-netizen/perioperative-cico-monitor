@@ -1,0 +1,19 @@
+{
+  "name": "围术期情景模拟工作台",
+  "version": "0.7.7",
+  "caseCount": 7,
+  "files": {
+    "index.html": "51726b8a5f784a81f496a80c870696bab52e3adfaed03c499dd86c35441c985b",
+    "studio.css": "550887885f777ef6c4f115a8724b535d3ac3a7202ef49be0b80189a87a09907b",
+    "studio.js": "c8bc6cc6cc39d99d348c99b9b46ee2737b6968caf083d488ff13372ea68a72e6",
+    "model.js": "0f0f9f8d44382394d5a78b00e64866f105353de088bb3e9c75497e8ce83a3faf",
+    "case-importer.js": "cb91a944f4325924d28588b7a786eb574e542e473f0b1f1b0471435b9075c8d4",
+    "text-import-ui.js": "ae2e451273514c3aeca3d09c1d91a07c3622fcb3400a2c553bafd8bdbb031527",
+    "workspace-layout.js": "1653afcef980b1c60b829483bf424a81e6009edbc6d09614a4d5327f89f2b19b",
+    "intervention-model.js": "1690114caeacf338c862d52747a8098b6def7549d21f1cc4385b2a641f177a4b",
+    "intervention-ui.js": "b4b9d0ed6d2990e59becaf09664b36f399039e5b6ebc8a28b0071870fd11aa83",
+    "intervention.css": "7dd2ea8e1eeffa9b646d0521e00c0ec885dbb856ec00b6541b7ea9d5085e6e05",
+    "cases.js": "bc1e4916572d5ec1f91102e7279aa5966cdb7a1aac0edbb6ad6a465c8f5c0cf7"
+  },
+  "scope": "Teaching draft. No automatic drug effect. No patient data upload."
+}
